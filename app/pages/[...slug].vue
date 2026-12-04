@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, watch } from "vue"
 import SlimTrustWidget from "~/components/ui/SlimTrustWidget.vue"
+import BookingEmbed from "~/components/BookingEmbed.vue"
 const config = useRuntimeConfig()
 
 interface YoastSchemaGraphItem {
@@ -251,6 +252,8 @@ const cleanSeoDescription = computed(() => seoDescription.value)
 
 const currentLayoutStyle = computed(() => contentAcf.value?.layoutstyle)
 
+const bookingUrl = "https://floatinggoat.dk/goat-booking?type=1"
+
 useSeoMeta({
 	title: () => decodeEntities(decodeHtml(rawTitle || "")),
 	titleTemplate: null,
@@ -293,6 +296,9 @@ useSeoMeta({
 
 		<div v-if="contentSlug === 'apartments'">
 			<SlimTrustWidget />
+		</div>
+		<div v-if="contentSlug === 'booking'" class="max-w-6xl mx-auto h-max">
+			<BookingEmbed :src="bookingUrl" />
 		</div>
 
 		<div v-if="['events', 'meetings-and-events', 'simple-meeting', 'rooftop-terrace', 'studio-apartment', 'bow-apartment', 'business-lounge'].includes(contentSlug)">
