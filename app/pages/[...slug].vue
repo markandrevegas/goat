@@ -117,9 +117,10 @@ const { data: allPages } = await getPages()
 
 const forApartments = ["rooftop-terrace"]
 const forEvents = ["business-lounge", "rooftop-terrace", "meetings-and-events"]
+const forSimpleMeeting = ["business-lounge", "rooftop-terrace"]
 const forBusiness = ["rooftop-terrace", "meetings-and-events"]
 const forStudio = ["bow-apartment", "studio-apartment", "rooftop-terrace"]
-const forExtras = ["business-lounge", "rooftop-terrace", "apartments"]
+const forExtras = ["business-lounge", "rooftop-terrace", "simple-meeting"]
 const forCaptainsQuarters = ["studio-apartment", "bow-apartment"]
 const forAboutUs = [""]
 
@@ -149,6 +150,8 @@ const relatedPages = computed(() => {
 		relatedSlugs = forAboutUs
 	} else if (forEvents.includes(currentSlug) || currentSlug === "ferry-access") {
 		relatedSlugs = forAboutUs
+	} else if (forEvents.includes(currentSlug) || currentSlug === "simple-meeting") {
+		relatedSlugs = forSimpleMeeting
 	}
 
 	return allPages.value.filter((page) => page.id !== contentId.value && relatedSlugs.includes(page.slug)).sort((a, b) => relatedSlugs.indexOf(a.slug) - relatedSlugs.indexOf(b.slug))
@@ -241,10 +244,10 @@ const ogImageWidth = computed(() => (yoastImage.value?.url ? yoastImage.value.wi
 const ogImageHeight = computed(() => (yoastImage.value?.url ? yoastImage.value.height : featuredImageUrl.value ? featuredImageHeight.value : 630) || 630)
 
 const canonicalUrl = computed(() => {
-  const rawSiteUrl = (config.public.siteUrl as string) || "https://floatinggoat.dk"
-  const siteUrl = rawSiteUrl.replace(/\/+$/, "")
-  const cleanPath = route.path.replace(/\/+$/, "")
-  return `${siteUrl}${cleanPath}`
+	const rawSiteUrl = (config.public.siteUrl as string) || "https://floatinggoat.dk"
+	const siteUrl = rawSiteUrl.replace(/\/+$/, "")
+	const cleanPath = route.path.replace(/\/+$/, "")
+	return `${siteUrl}${cleanPath}`
 })
 
 const cleanSeoTitle = computed(() => seoTitle.value)
@@ -297,7 +300,7 @@ useSeoMeta({
 		<div v-if="contentSlug === 'apartments'">
 			<SlimTrustWidget />
 		</div>
-		<div v-if="contentSlug === 'booking'" class="max-w-6xl mx-auto h-max">
+		<div v-if="contentSlug === 'booking'" class="mx-auto h-max max-w-6xl">
 			<BookingEmbed :src="bookingUrl" />
 		</div>
 

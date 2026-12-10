@@ -49,17 +49,25 @@ watch(
 	{ immediate: true }
 )
 
-const { getProducts } = useSharefox()
-const { data: products, error } = await getProducts()
-if (error.value || !products.value) {
-	console.log(error.value)
+import type { SharefoxExtraView } from "~/composables/useSharefox"
+
+const { getProducts, getProduct, matchExtras } = useSharefox()
+const { data: products } = await getProducts()
+const product = computed(() => products.value?.find((p) => p.slug === props.slug) ?? null)
+
+const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Copenhagen" })
+
+const { data: productDetail } = product.value?.id ? await getProduct(product.value.id, today) : { data: ref(null) }
+
+console.log(productDetail.value?.recommendedAccessories)
+
+const extras = computed(() => matchExtras(productDetail.value?.recommendedAccessories ?? [], products.value ?? []))
+
+if (import.meta.client) {
+	console.log("product = ", product.value)
 }
 
 const threeColumnItems = useCookie<any[]>("threeColumnsData", { default: () => [] })
-
-const product = computed(() => products.value?.find((p) => p.slug === props.slug) ?? null)
-console.log(products.value)
-console.log(props.slug)
 
 const specialSlugs = ["business-lounge", "studio-apartment", "rooftop-terrace", "simple-meeting"]
 const isSpecialSlug = computed(() => specialSlugs.includes(props.slug))
@@ -108,10 +116,10 @@ useHead(() => {
 
 if (import.meta.client && import.meta.dev) {
 	// console.log(props.acf)
-	console.log(props.relatedPages)
-	if (product.value) {
+	// console.log(props.relatedPages)
+	/*if (product.value) {
 		console.log(product.value)
-	}
+	}*/
 }
 const { data } = await useFetch<{ success: boolean; bookedRanges: BookedRange[] }>("/api/calendar")
 const bookedRanges = computed(() => data.value?.bookedRanges ?? [])
@@ -131,7 +139,7 @@ const bookedRanges = computed(() => data.value?.bookedRanges ?? [])
 				<div v-if="body" class="prose mb-4 max-w-none" v-html="body"></div>
 				<div v-if="body && slug === 'ferry-access'">
 					<h2 class="mb-4">Studio Apartment</h2>
-					<div class="flex flex-wrap w-full justify-start gap-4">
+					<div class="flex w-full flex-wrap justify-start gap-4">
 						<PrimaryButton :target="'_blank'" :text="''" :event-name="'download_check_in_studio_apartment_pdf'" :url="'https://floatinggoat.dk/wp-content/uploads/pdfs/check-in-check-out-studio-apartment-dec2026.pdf'" class="bg-palladian text-brand hover:bg-brand hover:text-palladian block text-xl uppercase hover:cursor-pointer">
 							<slot>
 								<span class="flex items-center justify-start gap-1"> <Pdf /><span class="inline-block">Check-in / Check-out Info</span> </span>
@@ -155,6 +163,16 @@ const bookedRanges = computed(() => data.value?.bookedRanges ?? [])
 					<NuxtLink to="/terms-business" v-html="'For companies'" class="border-brand hover:border-palladian w-max border-b-2 font-semibold transition-opacity duration-400" />
 				</div>
 				<PrimaryButton :text="acf?.call_to_action" :event-name="'book_meetings_and_events'" class="bg-brand text-palladian hover:bg-brand/80 hidden text-xl uppercase hover:cursor-pointer" />
+				<div v-if="slug === 'simple-meeting'">
+					<h3 class="mb-4 text-lg font-semibold">Simple meeting extras</h3>
+					<ul v-if="extras.length" class="flex flex-col gap-4">
+						<li v-for="extra in extras" :key="extra.id" class="border-palladian flex items-center gap-4 border-b pb-4">
+							<NuxtImg v-if="extra.image" :src="extra.image.startsWith('http') ? extra.image : `https://fg.floatinggoat.dk${extra.image}`" :alt="extra.name" width="80" height="80" loading="lazy" format="webp" class="size-20 object-cover" />
+							<span class="flex-1 font-semibold">{{ extra.name }}</span>
+							<span v-if="extra.priceFinal ?? extra.price" class="text-sm whitespace-nowrap">{{ extra.priceFinal ?? extra.price }} kr</span>
+						</li>
+					</ul>
+				</div>
 				<details v-if="acf?.extended_info_content" class="group border-palladian mt-8 w-full border-t [interpolate-size:allow-keywords] details-content:h-0 details-content:overflow-hidden details-content:opacity-0 details-content:transition-[height,opacity,content-visibility] details-content:transition-discrete details-content:duration-300 details-content:ease-out open:details-content:h-auto open:details-content:opacity-100">
 					<summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-semibold select-none [&::-webkit-details-marker]:hidden">
 						Practical information
@@ -203,19 +221,5 @@ const bookedRanges = computed(() => data.value?.bookedRanges ?? [])
 		<div v-if="slug === 'meetings-and-events'" class="mt-16 w-full">
 			<LazyThreeColumns v-if="threeColumnItems.length" :items="threeColumnItems" />
 		</div>
-		<!--<div v-if="['studio-apartment'].includes(slug)" class="hidden flex flex-col gap-4 md:grid md:grid-cols-4">
-			<div class="col-span-1"></div>
-			<div class="col-span-2 pr-8">
-				<details class="group border-palladian mt-8 w-full border-t [interpolate-size:allow-keywords] details-content:h-0 details-content:overflow-hidden details-content:opacity-0 details-content:transition-[height,opacity,content-visibility] details-content:transition-discrete details-content:duration-300 details-content:ease-out open:details-content:h-auto open:details-content:opacity-100">
-					<summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-semibold select-none [&::-webkit-details-marker]:hidden">
-						Booking Calendar
-						<svg class="size-5 shrink-0 transition-transform duration-300 group-open:rotate-180" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-							<path d="M5 8l5 5 5-5" />
-						</svg>
-					</summary>
-					<Calendar :booked-ranges="data?.bookedRanges || []" />
-				</details>
-			</div>
-		</div>-->
 	</article>
 </template>

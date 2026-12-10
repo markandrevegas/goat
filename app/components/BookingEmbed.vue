@@ -12,5 +12,5 @@ onBeforeUnmount(() => window.removeEventListener("message", onMessage))
 </script>
 
 <template>
-	<iframe :src="src" :style="{ height: height + 'px' }" class="w-full border-0 bg-palladian" loading="lazy" title="Booking" />
+	<iframe :src="src" :style="{ height: height + 'px' }" class="bg-palladian w-full border-0" loading="lazy" title="Booking" />
 </template>
