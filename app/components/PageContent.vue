@@ -8,6 +8,7 @@ import LazyThreeColumns from "~/components/ui/ThreeColumns.vue"
 import Pdf from "./icons/Pdf.vue"
 import Calendar from "./Calendar.vue"
 import SharefoxCalendar from "./SharefoxCalendar.vue"
+import type { SharefoxExtraItem } from "~/composables/useSharefox"
 
 interface BookedRange {
 	start: string
@@ -49,9 +50,7 @@ watch(
 	{ immediate: true }
 )
 
-import type { SharefoxExtraView } from "~/composables/useSharefox"
-
-const { getProducts, getProduct, matchExtras } = useSharefox()
+const { getProducts, getProduct } = useSharefox()
 const { data: products } = await getProducts()
 const product = computed(() => products.value?.find((p) => p.slug === props.slug) ?? null)
 
@@ -61,10 +60,23 @@ const { data: productDetail } = product.value?.id ? await getProduct(product.val
 
 console.log(productDetail.value?.recommendedAccessories)
 
-const extras = computed(() => matchExtras(productDetail.value?.recommendedAccessories ?? [], products.value ?? []))
-
+const extras = computed(() => productDetail.value?.recommendedAccessories ?? [])
 if (import.meta.client) {
-	console.log("product = ", product.value)
+	console.log("product = ", extras.value)
+}
+
+const lang: "dk" | "en" = "en"
+const loc = (v?: { dk?: string; en?: string } | string) => (typeof v === "string" ? v : v?.[lang] || v?.dk || v?.en || "")
+
+const extraTitle = (e: SharefoxExtraView) => loc(e.name).replace(/:\s*(from\s+|fra\s+)?(DKK\s*)?\d.*$/i, "")
+const extraPrice = (e: SharefoxExtraView) => {
+	const p = e.priceFinal ?? e.price
+	return p != null ? `DKK ${p}` : ""
+}
+const extraImage = (e: SharefoxExtraItem) => {
+	const link = e.images?.[0]?.link
+	if (!link) return null
+	return link.startsWith("http") ? link : `${imageBase}${encodeURI(link)}`
 }
 
 const threeColumnItems = useCookie<any[]>("threeColumnsData", { default: () => [] })
@@ -163,13 +175,22 @@ const bookedRanges = computed(() => data.value?.bookedRanges ?? [])
 					<NuxtLink to="/terms-business" v-html="'For companies'" class="border-brand hover:border-palladian w-max border-b-2 font-semibold transition-opacity duration-400" />
 				</div>
 				<PrimaryButton :text="acf?.call_to_action" :event-name="'book_meetings_and_events'" class="bg-brand text-palladian hover:bg-brand/80 hidden text-xl uppercase hover:cursor-pointer" />
-				<div v-if="slug === 'simple-meeting'">
-					<h3 class="mb-4 text-lg font-semibold">Simple meeting extras</h3>
+				<div v-if="['rooftop-terrace', 'business-lounge'].includes(slug)">
+					<h3 class="text-lg font-semibold">{{ title }} Extras</h3>
 					<ul v-if="extras.length" class="flex flex-col gap-4">
-						<li v-for="extra in extras" :key="extra.id" class="border-palladian flex items-center gap-4 border-b pb-4">
-							<NuxtImg v-if="extra.image" :src="extra.image.startsWith('http') ? extra.image : `https://fg.floatinggoat.dk${extra.image}`" :alt="extra.name" width="80" height="80" loading="lazy" format="webp" class="size-20 object-cover" />
-							<span class="flex-1 font-semibold">{{ extra.name }}</span>
-							<span v-if="extra.priceFinal ?? extra.price" class="text-sm whitespace-nowrap">{{ extra.priceFinal ?? extra.price }} kr</span>
+						<li v-for="extra in extras" :key="extra.id">
+							<details class="group border-palladian mt-8 w-full border-t [interpolate-size:allow-keywords] details-content:h-0 details-content:overflow-hidden details-content:opacity-0 details-content:transition-[height,opacity,content-visibility] details-content:transition-discrete details-content:duration-300 details-content:ease-out open:details-content:h-auto open:details-content:opacity-100">
+								<summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-semibold select-none [&::-webkit-details-marker]:hidden">
+									<span class="flex-1 font-semibold">{{ extraTitle(extra) }}</span>
+									<svg class="size-5 shrink-0 transition-transform duration-300 group-open:rotate-180" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+										<path d="M5 8l5 5 5-5" />
+									</svg>
+								</summary>
+								<div class="grid grid-cols-[120px_auto] gap-6">
+									<img v-if="extraImage(extra)" :src="extraImage(extra)!" :alt="loc(extra.images[0]?.heading) || extraTitle(extra)" width="80" height="80" loading="lazy" class="w-full flex-1 object-cover" />
+									<div v-html="extra.descriptionWeb?.en" class="text-palladian text-sm leading-relaxed [&_a]:underline [&_li]:pl-1 [&_ol]:list-decimal [&_ol]:space-y-1 [&_ol]:pl-5 [&_ul]:list-disc [&_ul]:space-y-1 [&_ul]:pl-5 [&_ul_ul]:mt-1 [&>*+*]:mt-3"></div>
+								</div>
+							</details>
 						</li>
 					</ul>
 				</div>

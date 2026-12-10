@@ -18,6 +18,20 @@ export interface SharefoxProductListItem {
 	productAvailability?: number
 }
 
+export interface SharefoxExtraItem {
+	id: number
+	name: string
+	descriptionWeb?: Localized
+	images: { link: string; heading?: Localized }[]
+	price: number
+	priceExclVat: number
+	customListPrice?: Localized
+	type?: string
+	slug: string
+	packageGroupName?: string
+	defaultSelection?: string
+}
+
 export interface SharefoxAccessoryPricing {
 	id: number
 	productAvailability: number
@@ -60,8 +74,8 @@ export interface SharefoxProduct {
 		productCategories: { id: number; name: string; slug?: string }[]
 	}
 	photosVideos?: any[]
-	includedAccessories: SharefoxAccessoryRef[]
-	recommendedAccessories: SharefoxAccessoryRef[]
+	includedAccessories: SharefoxExtraItem[]
+	recommendedAccessories: SharefoxExtraItem[]
 }
 
 export interface ProductUnavailabilityDays {
@@ -86,17 +100,6 @@ export interface DayAvailabilityBreakdown {
 
 export type ProductUnavailabilityDaysResponse = DayAvailabilityBreakdown[] | Record<string, any>
 
-export function matchExtras(accessories: SharefoxAccessoryRef[], products: SharefoxProductListItem[]): SharefoxExtraView[] {
-	const byId = new Map(products.map((p) => [p.id, p]))
-
-	return accessories.flatMap((a) => {
-		if ((a.productAvailability ?? 1) <= 0) return [] // only filter when the field exists
-		const p = byId.get(a.id)
-		if (!p) return []
-		return [{ ...a, name: p.name?.dk || p.name?.en || "", slug: p.slug, image: p.images?.[0]?.link }]
-	})
-}
-
 export function useSharefox() {
 	const sfServerFetch = <T>(path: string, query?: Record<string, any>) => {
 		const cleanPath = path.replace(/^\/+/, "")
@@ -113,7 +116,7 @@ export function useSharefox() {
 			const pageSize = 100
 			const all: SharefoxProductListItem[] = []
 			const seen = new Set<number>()
-	
+
 			for (let offset = 0; offset < 2000; offset += pageSize) {
 				const page = await sfServerFetch<SharefoxProductListItem[]>("products", { limit: pageSize, offset })
 				const fresh = (page ?? []).filter((p) => !seen.has(p.id))
@@ -165,7 +168,6 @@ export function useSharefox() {
 		getAvailableProducts,
 		getProduct,
 		fetchUnavailabilityDays,
-		fetchProductAvailability,
-		matchExtras
+		fetchProductAvailability
 	}
 }
