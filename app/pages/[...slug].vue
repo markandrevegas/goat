@@ -320,7 +320,7 @@ useSeoMeta({
 				<li v-for="post in posts" :key="post.id" class="mb-8 break-inside-avoid-column">
 					<NuxtLink :to="`/${post.slug}`" class="group flex flex-col">
 						<div class="mb-4 w-full overflow-hidden bg-black/5">
-							<NuxtImg :src="imageOf(post).source_url" :alt="imageOf(post).alt_text || ''" :width="imageOf(post).media_details?.width || 800" :height="imageOf(post).media_details?.height || 600" sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw" loading="lazy" format="webp" class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+							<NuxtImg :src="imageOf(post).source_url" :alt="imageOf(post).alt_text || ''" :width="imageOf(post).media_details?.width || 800" :height="imageOf(post).media_details?.height || 600" sizes="100vw sm:50vw md:33vw lg:25vw" loading="lazy" format="webp" class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105" />
 						</div>
 
 						<h2 class="text-base leading-snug font-semibold group-hover:underline" v-html="post.title.rendered"></h2>
