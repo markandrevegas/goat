@@ -56,11 +56,22 @@ const product = computed(() => products.value?.find((p) => p.slug === props.slug
 
 const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Copenhagen" })
 
+const extrasSources: Record<string, string[]> = {
+	"rooftop-terrace": ["rooftop-terrace"],
+	"business-lounge": ["business-lounge"],
+	"extra-services": ["rooftop-terrace", "business-lounge"]
+}
+const sourceIds = (extrasSources[props.slug] ?? []).map((s) => products.value?.find((p) => p.slug === s)?.id).filter((id): id is number => id != null)
+
+const details = await Promise.all(sourceIds.map((id) => getProduct(id, today)))
+const extras = computed(() => {
+	const seen = new Set<number | string>()
+	return details.flatMap((d) => d.data.value?.recommendedAccessories ?? []).filter((e) => (seen.has(e.id) ? false : (seen.add(e.id), true)))
+})
+
 const { data: productDetail } = product.value?.id ? await getProduct(product.value.id, today) : { data: ref(null) }
 
 console.log(productDetail.value?.recommendedAccessories)
-
-const extras = computed(() => productDetail.value?.recommendedAccessories ?? [])
 if (import.meta.client) {
 	console.log("product = ", extras.value)
 }
@@ -175,8 +186,8 @@ const bookedRanges = computed(() => data.value?.bookedRanges ?? [])
 					<NuxtLink to="/terms-business" v-html="'For companies'" class="border-brand hover:border-palladian w-max border-b-2 font-semibold transition-opacity duration-400" />
 				</div>
 				<PrimaryButton :text="acf?.call_to_action" :event-name="'book_meetings_and_events'" class="bg-brand text-palladian hover:bg-brand/80 hidden text-xl uppercase hover:cursor-pointer" />
-				<div v-if="['rooftop-terrace', 'business-lounge'].includes(slug)">
-					<h3 class="text-lg font-semibold">{{ title }} Extras</h3>
+				<div v-if="['rooftop-terrace', 'business-lounge', 'extra-services'].includes(slug)">
+					<h3 class="text-lg font-semibold"><span v-html="title"></span></h3>
 					<ul v-if="extras.length" class="flex flex-col gap-4">
 						<li v-for="extra in extras" :key="extra.id">
 							<details class="group border-palladian mt-8 w-full border-t [interpolate-size:allow-keywords] details-content:h-0 details-content:overflow-hidden details-content:opacity-0 details-content:transition-[height,opacity,content-visibility] details-content:transition-discrete details-content:duration-300 details-content:ease-out open:details-content:h-auto open:details-content:opacity-100">
