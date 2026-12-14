@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1024,
+    "name": {
+      "dk": "Simple Meeting ",
+      "en": "Simple Meeting "
+    },
+    "price": 2438,
+    "priceExclVat": 1950.4,
+    "customListPrice": {
+      "en": "DKK 1,950 excl. VAT (3 hours)",
+      "dk": "1.950,- ekskl. moms (3 timer)"
+    },
+    "perDay": true,
+    "images": [
+      {
+        "link": "/uploads1/tools/Skærmbillede_2026-09-18_kl._12.30.25_1789727431.jpg",
+        "heading": {
+          "dk": "Simple Meeting",
+          "en": "Simple Meeting"
+        }
+      }
+    ],
+    "retailPriceForDisplay": 0,
+    "displayRetailPrice": false,
+    "slug": "simple-meeting",
+    "subscriptionProduct": false,
+    "subscriptionMonthlyPrice": 0,
+    "subscriptionMonthlyPriceExclVat": null,
+    "member": 2438,
+    "vat": 487.6,
+    "isInCart": false,
+    "hasInventoryBulk": false,
+    "hasInventory": false,
+    "hasVariants": false
+  },
+  {
+    "id": 1027,
+    "name": {
+      "dk": "Rooftop Terrace",
+      "en": ""
+    },
+    "price": 15000,
+    "priceExclVat": 12000,
+    "customListPrice": {
+      "en": "DKK 800 per hour excl. VAT (min. 3 hours)",
+      "dk": "800,- pr. time ekskl. moms (min. 3 timer)"
+    },
+    "perDay": true,
+    "images": [
+      {
+        "link": "/uploads1/tools/Rooftop_beskaaret_1784716010.jpg",
+        "heading": {
+          "dk": "Rooftop",
+          "en": ""
+        }
+      }
+    ],
+    "retailPriceForDisplay": 0,
+    "displayRetailPrice": false,
+    "slug": "rooftop-terrace",
+    "subscriptionProduct": false,
+    "subscriptionMonthlyPrice": 0,
+    "subscriptionMonthlyPriceExclVat": null,
+    "member": 15000,
+    "vat": 3000,
+    "isInCart": false,
+    "hasInventoryBulk": false,
+    "hasInventory": true,
+    "hasVariants": true
+  },
+  {
+    "id": 1022,
+    "name": {
+      "dk": "Business Lounge",
+      "en": "Business Lounge"
+    },
+    "price": 15000,
+    "priceExclVat": 12000,
+    "customListPrice": {
+      "en": "DKK 800 per hour excl. VAT (min. 3 hours)",
+      "dk": "800,- pr. time ekskl. moms (min. 3 timer)"
+    },
+    "perDay": true,
+    "images": [
+      {
+        "link": "/uploads1/tools/Skærmbillede_2026-09-18_kl._12.27.31_1789727261.jpg",
+        "heading": {
+          "dk": "Business Lounge",
+          "en": "Business Lounge"
+        }
+      }
+    ],
+    "retailPriceForDisplay": 0,
+    "displayRetailPrice": false,
+    "slug": "business-lounge",
+    "subscriptionProduct": false,
+    "subscriptionMonthlyPrice": 0,
+    "subscriptionMonthlyPriceExclVat": null,
+    "member": 15000,
+    "vat": 3000,
+    "isInCart": false,
+    "hasInventoryBulk": false,
+    "hasInventory": false,
+    "hasVariants": true
+  },
+  {
+    "id": 1025,
+    "name": {
+      "dk": "Events",
+      "en": ""
+    },
+    "price": 15000,
+    "priceExclVat": 12000,
+    "customListPrice": {
+      "en": "DKK 800 per hour excl. VAT (min. 3 hours)",
+      "dk": "800,- pr. time ekskl. moms (min. 3 timer)"
+    },
+    "perDay": true,
+    "images": [
+      {
+        "link": "/uploads1/tools/Skærmbillede_2026-07-22_kl._11.27.02_1784716381.jpg",
+        "heading": {
+          "dk": "Events",
+          "en": "Events"
+        }
+      }
+    ],
+    "retailPriceForDisplay": 0,
+    "displayRetailPrice": false,
+    "slug": "events",
+    "subscriptionProduct": false,
+    "subscriptionMonthlyPrice": 0,
+    "subscriptionMonthlyPriceExclVat": null,
+    "member": 15000,
+    "vat": 3000,
+    "isInCart": false,
+    "hasInventoryBulk": false,
+    "hasInventory": false,
+    "hasVariants": true
+  }
+]

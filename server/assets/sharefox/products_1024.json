@@ -1,0 +1,277 @@
+{
+  "id": 1024,
+  "productGroup": {
+    "name": {
+      "dk": "Simple Meeting ",
+      "en": "Simple Meeting "
+    },
+    "customListPrice": {
+      "en": "DKK 1,950 excl. VAT (3 hours)",
+      "dk": "1.950,- ekskl. moms (3 timer)"
+    },
+    "descriptionWeb": {
+      "dk": "<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">Med Simple Meeting lejer I vores m&oslash;delokale p&aring; Floating G.O.A.T. i 3 timer. &Oslash;kologisk kaffe og 1 sodavand er inkluderet, s&aring; det er nemt og enkelt at komme i gang.</span></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Inkluderet:</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Konferencebord med plads til op til 15 personer</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">2 store sk&aelig;rme til pr&aelig;sentationer</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">3 whiteboards</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Hurtigt og stabilt WiFi</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Aircondition og DUKA-ventilation</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Fri kaffe &ndash; vores egen &oslash;kologiske luksuskaffe fra Coffee by Primate's</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">1 sodavand eller vand pr. person</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Adgang til Rooftop Terrace med udsigt over K&oslash;benhavns Havn og Langebro</span></li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Praktisk information:</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Selvindtjek: I tjekker selv ind ved ankomst. Der er ikke bemanding eller betjening under m&oslash;det</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Forplejning: I er velkomne til at medbringe egen mad. Der er service til r&aring;dighed</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Oprydning: I rydder selv op efter m&oslash;det &ndash; skyl service af og s&aelig;t det i opvaskemaskinen</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Toiletter: Der er adgang til 2 separate toiletter</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Rygning: Rygning er ikke tilladt ombord og skal foreg&aring; p&aring; kajen. Vaping er tilladt p&aring; Rooftop Terrace</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Parking: Mulighed for offentlig parkering ude foran f&aelig;rgen</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">I har f&oslash;rst adgang til lokalet fra det tidspunkt, I har booket</span></li>\n</ul>",
+      "en": "<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">With Simple Meeting, you can book our meeting room on board Floating G.O.A.T. for 3 hours with free organic coffee and 2 softdrinks included. It is simple and easy.</span></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Included:</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Conference table with seating for up to 15 people</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">2 large screens for presentations</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">3 whiteboards</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Fast and reliable Wi-Fi</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Air conditioning and central heated</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Free coffee &ndash; our own premium organic coffee from Coffee by Primate's</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">2 soft drinks or bottles of water per person</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Access to the Rooftop Terrace, offering views of Copenhagen Harbour and Langebro</span></li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Practical information:</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\">Self check-in: You check yourself in upon arrival. No staff or on-site assistance is available during the meeting</li>\n<li style=\"font-weight: 400;\" aria-level=\"1\">Catering: You are welcome to bring your own food. Tableware is provided</li>\n<li style=\"font-weight: 400;\" aria-level=\"1\">Cleaning up: You are responsible for tidying up after the meeting. Please rinse the tableware and place it in the dishwasher</li>\n<li style=\"font-weight: 400;\" aria-level=\"1\">Restrooms: Access to 2 separate restrooms is available</li>\n<li style=\"font-weight: 400;\" aria-level=\"1\">Smoking: Smoking is not permitted on board and must take place on the quay. Vaping is permitted on the Rooftop Terrace</li>\n<li style=\"font-weight: 400;\" aria-level=\"1\">Parking: Multiple options for public parking just outside the ferry</li>\n<li style=\"font-weight: 400;\" aria-level=\"1\">Access:<span style=\"font-weight: 400;\"> You may only access the meeting room from the start time of your booking</span></li>\n</ul>\n<p>&nbsp;</p>"
+    },
+    "descriptionApp": {
+      "dk": "",
+      "en": ""
+    },
+    "usageAreas": {
+      "dk": "",
+      "en": ""
+    },
+    "summary": {
+      "dk": "<p>Book vores m&oslash;delokale i 3 timer</p>",
+      "en": "<p>Book vores m&oslash;delokale i 3 timer</p>"
+    },
+    "titleTag": {
+      "dk": "",
+      "en": ""
+    },
+    "hasFixedPeriod": true,
+    "hasOpenEndedReturn": false,
+    "fixedPeriod": 180,
+    "hasInventory": false,
+    "hasInventoryBulk": false,
+    "price": 2437.5,
+    "priceExclVat": 1950,
+    "member": 2438,
+    "perDay": true,
+    "isMember": false,
+    "images": [
+      {
+        "link": "/uploads1/tools/Skærmbillede_2026-09-18_kl._12.30.25_1789727431.jpg",
+        "heading": {
+          "dk": "Simple Meeting",
+          "en": "Simple Meeting"
+        }
+      },
+      {
+        "link": "/uploads1/tools/Simple_Meeting_1784714133.jpg",
+        "heading": {
+          "dk": "Simple Meeting",
+          "en": "Simple Meeting"
+        }
+      },
+      {
+        "link": "/uploads1/tools/Skærmbillede_2026-09-18_kl._12.29.23_1789727380.jpg",
+        "heading": {
+          "dk": "Simple Meeting",
+          "en": "Simple Meeting"
+        }
+      },
+      {
+        "link": "/uploads1/tools/Rooftop_1789726630.jpg",
+        "heading": {
+          "dk": "Rooftop",
+          "en": "Rooftop"
+        }
+      }
+    ],
+    "productCategories": [
+      {
+        "id": 87,
+        "name": {
+          "dk": "Category D",
+          "en": ""
+        },
+        "parent": 11,
+        "sortPopular": 5,
+        "categoryImageDesktopUrl": "https://cdn.mysharefox.com/donottouchprtemplate/uploads/documents/Event_property_category_D_(1).png",
+        "categoryImageMobileUrl": "https://cdn.mysharefox.com/donottouchprtemplate/uploads/documents/Event_property_category_D_(1).png",
+        "categoryDisplayText": {
+          "dk": "Category D",
+          "en": ""
+        },
+        "slug": "d",
+        "categoryImageDisplay": true,
+        "title": {
+          "dk": "",
+          "en": ""
+        },
+        "description": {
+          "dk": "",
+          "en": ""
+        },
+        "metaTitle": null,
+        "metaDescription": null,
+        "rentalCategory": true
+      }
+    ]
+  },
+  "channelGroups": [
+    {
+      "id": 1,
+      "name": "Pick up in store",
+      "pricingAdditionalItemsId": 14,
+      "longDescription": "",
+      "imageUrl": "/img/shop_light.png",
+      "imageHighlightedUrl": "/img/shop_dark.png",
+      "adminVisible": true,
+      "price": 0
+    }
+  ],
+  "includedAccessories": [
+    {
+      "id": 1045,
+      "name": {
+        "dk": "Lokale",
+        "en": ""
+      },
+      "quantity": 1,
+      "type": "includedAccessory",
+      "hasInventory": true,
+      "usage": null
+    }
+  ],
+  "recommendedAccessories": [],
+  "variants": [],
+  "variantDimensions": [],
+  "userPreferedLocation": null,
+  "photosVideos": [],
+  "locations": [
+    {
+      "id": 17593,
+      "name": "Floating G.O.A.T.",
+      "address": "Langebrogade 1C",
+      "lat": 55.670800884163,
+      "lon": 12.580856683732,
+      "locationGroupName": "-",
+      "openingHours": "-",
+      "channelId": 6,
+      "channelGroupId": 1,
+      "handoverUserTimeForPickup": [
+        {
+          "id": 91,
+          "displayName": "09:00-12:00",
+          "hourInDayStart": "09:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111111",
+          "cutOffTime": null
+        },
+        {
+          "id": 92,
+          "displayName": "13:00-16:00",
+          "hourInDayStart": "13:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111111",
+          "cutOffTime": null
+        }
+      ],
+      "handoverUserTimeForReturn": [
+        {
+          "id": 93,
+          "displayName": "09:00",
+          "hourInDayStart": "09:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111111",
+          "cutOffTime": null
+        },
+        {
+          "id": 94,
+          "displayName": "10:00",
+          "hourInDayStart": "10:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111111",
+          "cutOffTime": null
+        },
+        {
+          "id": 95,
+          "displayName": "11:00",
+          "hourInDayStart": "11:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111111",
+          "cutOffTime": null
+        },
+        {
+          "id": 96,
+          "displayName": "12:00",
+          "hourInDayStart": "12:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111111",
+          "cutOffTime": null
+        },
+        {
+          "id": 97,
+          "displayName": "13:00",
+          "hourInDayStart": "13:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111111",
+          "cutOffTime": null
+        },
+        {
+          "id": 98,
+          "displayName": "14:00",
+          "hourInDayStart": "14:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111111",
+          "cutOffTime": null
+        },
+        {
+          "id": 99,
+          "displayName": "15:00",
+          "hourInDayStart": "15:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111111",
+          "cutOffTime": null
+        },
+        {
+          "id": 100,
+          "displayName": "16:00",
+          "hourInDayStart": "16:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111111",
+          "cutOffTime": null
+        }
+      ],
+      "description": null
+    }
+  ],
+  "retailPriceForDisplay": 0,
+  "displayRetailPrice": false,
+  "slug": "simple-meeting",
+  "customPricingScheme": "custom_pricing_1",
+  "subscriptionProduct": false,
+  "subscriptionMonthlyPrice": 0,
+  "subscriptionMonthlyPriceExclVat": null,
+  "productQuestionTemplateId": 10,
+  "productQuestionEnable": true,
+  "productQuestionTemplates": {
+    "name": "Custom Template 82642",
+    "display_on_add_to_cart": false,
+    "questions": [
+      {
+        "id": 10,
+        "product_question_template_id": 10,
+        "question": {
+          "en": "I confirm that I am at least 25 years old and understand that parties and smoking are not permitted on board",
+          "dk": "Jeg bekræfter, at jeg er mindst 25 år, og er indforstået med, at fester og rygning ikke er tilladt om bord"
+        },
+        "answer_type": "dropdown",
+        "predefined_values": {
+          "en": [
+            "Yes",
+            "No"
+          ],
+          "dk": [
+            "Ja ",
+            "Nej "
+          ]
+        },
+        "is_required": true,
+        "display_order": 1
+      }
+    ]
+  }
+}

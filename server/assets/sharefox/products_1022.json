@@ -1,0 +1,1561 @@
+{
+  "id": 1022,
+  "productGroup": {
+    "name": {
+      "dk": "Business Lounge",
+      "en": "Business Lounge"
+    },
+    "customListPrice": {
+      "en": "DKK 800 per hour excl. VAT (min. 3 hours)",
+      "dk": "800,- pr. time ekskl. moms (min. 3 timer)"
+    },
+    "descriptionWeb": {
+      "dk": "<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">Business Lounge ombord p&aring; Floating G.O.A.T. er det perfekte sted til en strategidag, et teamevent eller et kundem&oslash;de. Loungen har plads til 15 personer ved et konferencebord eller 20 personer fordelt p&aring; 3 separate gruppeborde.</span></p>\n<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\"><br /></span><strong>Pris:</strong><span style=\"font-weight: 400;\"> 800 kr. pr. time ekskl. moms (min. 3 timer)</span></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Inkluderet:</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">2 store sk&aelig;rme til pr&aelig;sentationer</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">3 whiteboards</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Hurtigt og stabilt WiFi</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Aircondition og DUKA-ventilation</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Adgang til Rooftop Terrace</span></li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Forplejning:</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">&Oslash;nsker I mad fra Aristo eller Mama Esma, kan I skrive det i kommentarfeltet ved booking, s&aring; sender vi jer menu og priser.</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Ved bestilling af mad hj&aelig;lper vores v&aelig;rtinde med at modtage og anrette maden. Bem&aelig;rk, at dette ikke inkluderer tjenerservice</span></li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Praktisk information:</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Rygning er ikke tilladt ombord og skal foreg&aring; p&aring; kajen. Vaping er tilladt p&aring; Rooftop Terrace</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">I har f&oslash;rst adgang til lokalet fra det tidspunkt, I har booket</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Der er adgang til 2 separate toiletter</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Mulighed for offentlig parkering ude foran f&aelig;rgen</span></li>\n</ul>",
+      "en": "<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">The Business Lounge on board Floating G.O.A.T. is the perfect place, for a strategy day, team event, or a customer meeting. The Lounge accommodates up to 15 people at a conference table or up to 20 people seated at 3 separate group tables.</span></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Price:</strong><span style=\"font-weight: 400;\"> DKK 800 per hour, excluding VAT (minimum booking: 3 hours)</span></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Included:</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">2 large screens for presentations</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">3 whiteboards</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Fast and reliable Wi-Fi</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Air conditioning and central heated</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Access to the Rooftop Terrace</span></li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Catering:</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">If you would like to order food from Aristo or <span style=\"font-weight: 400; font-family: inherit; color: inherit;\">Mama Esma</span></span><span style=\"font-weight: 400;\">, you can specify your preferences in the comments field when making your booking.</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">If you order food, our event host will assist with receiving and arranging the food. Please note that this does not include table service.&nbsp;</span></li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Practical information:</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Smoking is not permitted on board and must take place on the quay. Vaping is permitted on the Rooftop Terrace.</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">You may only access the room from the start time of your booking.</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Access to 2 separate restrooms is available.</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Multiple options for public parking just outside the ferry</span></li>\n</ul>"
+    },
+    "descriptionApp": {
+      "dk": "",
+      "en": ""
+    },
+    "usageAreas": {
+      "dk": "",
+      "en": ""
+    },
+    "summary": {
+      "dk": "<p style=\"font-family: inherit; color: inherit;\"><strong>Forplejning / frokost</strong></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\">Skriv venligst hvad I &oslash;nsker af <strong>frokostforplejning</strong> i kommentarfeltet ved booking.<span class=\"Apple-converted-space\">&nbsp;</span></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Bagels og sandwiches fra Mama Esma&rsquo;s</strong></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\">Frisklavede bagels, sandwiches og salater <strong>fra KB Bagelshop</strong>, tilberedt fra bunden med friske r&aring;varer.<span class=\"Apple-converted-space\">&nbsp;</span></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\">BAGELS</p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li class=\"li3\">Tunbagel &ndash; Kernebagel &ndash; Tun &ndash; Pesto &ndash; 89,-</li>\n<li class=\"li3\">Laksebagel &ndash; Grov bagel &ndash; Laks &ndash; Hvidl&oslash;gsdressing &ndash; 109,-</li>\n<li class=\"li3\">Vegetarbagel &ndash; Kernebagel &ndash; Falafel &ndash; Pesto &ndash; 79,-</li>\n<li class=\"li3\">Veganbagel &ndash; Grov bagel &ndash; Falafel &ndash; Chilihummus &ndash; 79,-</li>\n<li class=\"li3\">Byg-selv-bagel &ndash; Valgfri protein &ndash; Valgfrit fyld &ndash; 79,-</li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\">SANDWICHES</p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li class=\"li3\">Tunsandwich &ndash; Grovt sandwichbr&oslash;d &ndash; Tun &ndash; Pesto &ndash; 99,-</li>\n<li class=\"li3\">Varm panini &ndash; Kylling &ndash; Cheddar &ndash; Pesto &ndash; 89,-</li>\n<li class=\"li3\">Laksesandwich &ndash; Laks &ndash; Valgfrit fyld &ndash; 119,-</li>\n<li class=\"li3\">Vegetarsandwich &ndash; Falafel &ndash; Hummus &ndash; Pesto &ndash; 89,-</li>\n<li class=\"li3\">KB Sandwich &ndash; 89,-</li>\n<li class=\"li3\">Club Sandwich &ndash; 89,-</li>\n<li class=\"li3\">Byg-selv-sandwich &ndash; Valgfri protein &ndash; Valgfrit fyld &ndash; 89,-</li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\">SALAT</p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li class=\"li3\">Pastasalat med kylling &ndash; Majs &ndash; Gulerod &ndash; Cr&egrave;me fraiche-dressing &ndash; 75,-</li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Sm&oslash;rrebr&oslash;d fra Aristo</strong></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\">Klassisk dansk sm&oslash;rrebr&oslash;d fra Restaurant Aristo. Der anbefales 2 stykker pr. person.</p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>FISK</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li class=\"li3\">Sennepssild &ndash; Dild &ndash; Bacon &ndash; 155,-</li>\n<li class=\"li3\">Karrysild &ndash; &AElig;ggesalat &ndash; Karse &ndash; 145,-</li>\n<li class=\"li3\">R&oslash;get laks &ndash; Pocheret &aelig;g &ndash; Cremet spinat &ndash; 175,-</li>\n<li class=\"li3\">Paneret r&oslash;dsp&aelig;tte &ndash; Citronmayo &ndash; Rejer &ndash; 185,-</li>\n<li class=\"li3\">Paneret r&oslash;dsp&aelig;tte &ndash; Remoulade &ndash; Salat &ndash; 165,-</li>\n<li class=\"li3\">&AElig;g og Rejer &ndash; Tomatpulver &ndash; Dild &ndash; 165,-</li>\n<li class=\"li3\">Spicy rejesalat &ndash; Avocado pur&eacute; &ndash; p&aring; toastbr&oslash;d &ndash; 195,-</li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\"><strong><br />K&Oslash;D OG FJERKR&AElig;</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li class=\"li3\">Braiseret shortribs &ndash; Torsk &ndash; L&oslash;vstikke &ndash; 225,-</li>\n<li class=\"li3\">H&oslash;nsesalat &ndash; Bacon &ndash; Gr&oslash;nne &aelig;bler &ndash; 155,-</li>\n<li class=\"li3\">Roastbeef &ndash; Ristede l&oslash;g &ndash; Remoulade &ndash; 165,-</li>\n<li class=\"li3\">Tatar af oksem&oslash;rbrad &ndash; Chorizo &ndash; Spejl&aelig;g &ndash; 195,-</li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\"><strong><br />GR&Oslash;NT</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li class=\"li3\">Kartoffelmad &ndash; Svampemayo &ndash; Karotter &ndash; 155,-</li>\n<li class=\"li3\">Svampetoast &ndash; Spinat &ndash; Parmesan &ndash; 175,-</li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>",
+      "en": "<p style=\"font-family: inherit; color: inherit;\"><strong>Forplejning / frokost</strong></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\">Skriv venligst hvad I &oslash;nsker af <strong>frokostforplejning</strong> i kommentarfeltet ved booking.<span class=\"Apple-converted-space\">&nbsp;</span></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Bagels og sandwiches fra Mama Esma&rsquo;s</strong></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\">Frisklavede bagels, sandwiches og salater <strong>fra KB Bagelshop</strong>, tilberedt fra bunden med friske r&aring;varer.<span class=\"Apple-converted-space\">&nbsp;</span></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\">BAGELS</p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li class=\"li3\">Tunbagel &ndash; Kernebagel &ndash; Tun &ndash; Pesto &ndash; 89,-</li>\n<li class=\"li3\">Laksebagel &ndash; Grov bagel &ndash; Laks &ndash; Hvidl&oslash;gsdressing &ndash; 109,-</li>\n<li class=\"li3\">Vegetarbagel &ndash; Kernebagel &ndash; Falafel &ndash; Pesto &ndash; 79,-</li>\n<li class=\"li3\">Veganbagel &ndash; Grov bagel &ndash; Falafel &ndash; Chilihummus &ndash; 79,-</li>\n<li class=\"li3\">Byg-selv-bagel &ndash; Valgfri protein &ndash; Valgfrit fyld &ndash; 79,-</li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\">SANDWICHES</p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li class=\"li3\">Tunsandwich &ndash; Grovt sandwichbr&oslash;d &ndash; Tun &ndash; Pesto &ndash; 99,-</li>\n<li class=\"li3\">Varm panini &ndash; Kylling &ndash; Cheddar &ndash; Pesto &ndash; 89,-</li>\n<li class=\"li3\">Laksesandwich &ndash; Laks &ndash; Valgfrit fyld &ndash; 119,-</li>\n<li class=\"li3\">Vegetarsandwich &ndash; Falafel &ndash; Hummus &ndash; Pesto &ndash; 89,-</li>\n<li class=\"li3\">KB Sandwich &ndash; 89,-</li>\n<li class=\"li3\">Club Sandwich &ndash; 89,-</li>\n<li class=\"li3\">Byg-selv-sandwich &ndash; Valgfri protein &ndash; Valgfrit fyld &ndash; 89,-</li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\">SALAT</p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li class=\"li3\">Pastasalat med kylling &ndash; Majs &ndash; Gulerod &ndash; Cr&egrave;me fraiche-dressing &ndash; 75,-</li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>Sm&oslash;rrebr&oslash;d fra Aristo</strong></p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\">Klassisk dansk sm&oslash;rrebr&oslash;d fra Restaurant Aristo. Der anbefales 2 stykker pr. person.</p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>\n<p style=\"font-family: inherit; color: inherit;\"><strong>FISK</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li class=\"li3\">Sennepssild &ndash; Dild &ndash; Bacon &ndash; 155,-</li>\n<li class=\"li3\">Karrysild &ndash; &AElig;ggesalat &ndash; Karse &ndash; 145,-</li>\n<li class=\"li3\">R&oslash;get laks &ndash; Pocheret &aelig;g &ndash; Cremet spinat &ndash; 175,-</li>\n<li class=\"li3\">Paneret r&oslash;dsp&aelig;tte &ndash; Citronmayo &ndash; Rejer &ndash; 185,-</li>\n<li class=\"li3\">Paneret r&oslash;dsp&aelig;tte &ndash; Remoulade &ndash; Salat &ndash; 165,-</li>\n<li class=\"li3\">&AElig;g og Rejer &ndash; Tomatpulver &ndash; Dild &ndash; 165,-</li>\n<li class=\"li3\">Spicy rejesalat &ndash; Avocado pur&eacute; &ndash; p&aring; toastbr&oslash;d &ndash; 195,-</li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\"><strong><br />K&Oslash;D OG FJERKR&AElig;</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li class=\"li3\">Braiseret shortribs &ndash; Torsk &ndash; L&oslash;vstikke &ndash; 225,-</li>\n<li class=\"li3\">H&oslash;nsesalat &ndash; Bacon &ndash; Gr&oslash;nne &aelig;bler &ndash; 155,-</li>\n<li class=\"li3\">Roastbeef &ndash; Ristede l&oslash;g &ndash; Remoulade &ndash; 165,-</li>\n<li class=\"li3\">Tatar af oksem&oslash;rbrad &ndash; Chorizo &ndash; Spejl&aelig;g &ndash; 195,-</li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\"><strong><br />GR&Oslash;NT</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li class=\"li3\">Kartoffelmad &ndash; Svampemayo &ndash; Karotter &ndash; 155,-</li>\n<li class=\"li3\">Svampetoast &ndash; Spinat &ndash; Parmesan &ndash; 175,-</li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>"
+    },
+    "titleTag": {
+      "dk": "",
+      "en": ""
+    },
+    "hasFixedPeriod": false,
+    "hasOpenEndedReturn": false,
+    "fixedPeriod": 180,
+    "hasInventory": false,
+    "hasInventoryBulk": false,
+    "price": 15000,
+    "priceExclVat": 12000,
+    "member": 15000,
+    "perDay": true,
+    "isMember": false,
+    "images": [
+      {
+        "link": "/uploads1/tools/Skærmbillede_2026-09-18_kl._12.27.31_1789727261.jpg",
+        "heading": {
+          "dk": "Business Lounge",
+          "en": "Business Lounge"
+        }
+      },
+      {
+        "link": "/uploads1/tools/Simple_Meeting_1784714608.jpg",
+        "heading": {
+          "dk": "Mødelokale",
+          "en": ""
+        }
+      },
+      {
+        "link": "/uploads1/tools/Skærmbillede_2026-09-18_kl._12.25.35_1789727166.jpg",
+        "heading": {
+          "dk": "Business Lounge",
+          "en": "Business Lounge"
+        }
+      },
+      {
+        "link": "/uploads1/tools/Mødelokale__beskaaret_1784714559.jpg",
+        "heading": {
+          "dk": "Mødelokale",
+          "en": "Mødelokale"
+        }
+      },
+      {
+        "link": "/uploads1/tools/Rooftop_1789726996.jpg",
+        "heading": {
+          "dk": "Rooftop",
+          "en": "Rooftop"
+        }
+      }
+    ],
+    "productCategories": [
+      {
+        "id": 80,
+        "name": {
+          "en": "Category A",
+          "no": "Produktkategori A"
+        },
+        "parent": 11,
+        "sortPopular": 2,
+        "categoryImageDesktopUrl": "https://cdn.mysharefox.com/donottouchprtemplate/uploads/documents/Event_property_category_A_(1).png",
+        "categoryImageMobileUrl": "https://cdn.mysharefox.com/donottouchprtemplate/uploads/documents/Event_property_category_A_(1).png",
+        "categoryDisplayText": {
+          "en": "Category A",
+          "no": "Produktkategori A"
+        },
+        "slug": "a",
+        "categoryImageDisplay": true,
+        "title": {
+          "en": "",
+          "no": ""
+        },
+        "description": {
+          "en": "",
+          "no": ""
+        },
+        "metaTitle": null,
+        "metaDescription": null,
+        "rentalCategory": true
+      }
+    ]
+  },
+  "channelGroups": [
+    {
+      "id": 1,
+      "name": "Pick up in store",
+      "pricingAdditionalItemsId": 14,
+      "longDescription": "",
+      "imageUrl": "/img/shop_light.png",
+      "imageHighlightedUrl": "/img/shop_dark.png",
+      "adminVisible": true,
+      "price": 0
+    }
+  ],
+  "includedAccessories": [
+    {
+      "id": 1045,
+      "name": {
+        "dk": "Lokale",
+        "en": ""
+      },
+      "quantity": 1,
+      "type": "includedAccessory",
+      "hasInventory": true,
+      "usage": null
+    }
+  ],
+  "recommendedAccessories": [
+    {
+      "id": 1026,
+      "name": {
+        "en": "Beverage Package: from DKK 94 per person",
+        "dk": "Drikkevarepakke: fra 94 kr. pr. person"
+      },
+      "descriptionWeb": {
+        "en": "<p style=\"font-family: inherit; color: inherit;\"><strong>Includes:</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\">Our own specially developed organic luxury coffee from Coffee By Primate&rsquo;s &ndash; served as filter coffee or speciality coffee (latte, cappuccino, cortado, flat white, espresso and more)</li>\n<li style=\"font-weight: 400;\" aria-level=\"1\">Tea</li>\n<li style=\"font-weight: 400;\" aria-level=\"1\">Soft drinks, sparkling water and beer<br /><br /></li>\n</ul>\n<p dir=\"ltr\" style=\"font-family: inherit; color: inherit;\"><strong>Price per person (incl. VAT):</strong></p>\n<ul dir=\"ltr\" style=\"font-family: inherit; color: inherit;\">\n<li>1&ndash;4 hours: DKK 94</li>\n<li>5&ndash;8 hours: DKK 188</li>\n<li>9&ndash;12 hours: DKK 250</li>\n</ul>",
+        "dk": "<p><strong>Indeholder:</strong></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Vores egenudviklede, &oslash;kologiske luksuskaffe fra Coffee By Primate&rsquo;s &ndash; som filterkaffe eller specialkaffe (latte, cappuccino, cortado, flat white, espresso m.m.)</li>\n<li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Te</li>\n<li class=\"font-claude-response-body whitespace-normal break-words pl-2\">Sodavand, mineralvand og &oslash;l<br /><br /></li>\n</ul>\n<p dir=\"ltr\" style=\"font-family: inherit; color: inherit;\"><strong>Pris pr. person (inkl. moms):</strong></p>\n<ul dir=\"ltr\" style=\"font-family: inherit; color: inherit;\">\n<li>1&ndash;4 timer: 94 kr.</li>\n<li>5&ndash;8 timer: 188 kr.</li>\n<li>9&ndash;12 timer: 250 kr.</li>\n</ul>"
+      },
+      "usageAreas": {
+        "en": "",
+        "dk": ""
+      },
+      "sizeUnits": 1,
+      "images": [
+        {
+          "link": "/uploads1/tools/Drikkevarepakke_kvadratisk_v3_1784543940.jpg",
+          "heading": {
+            "dk": "Drikkevarepakke",
+            "en": ""
+          }
+        }
+      ],
+      "price": 250,
+      "priceExclVat": 200,
+      "vatRate": 0.25,
+      "customListPrice": {
+        "en": "From DKK 94 per person",
+        "dk": "Fra 94 kr. pr. person"
+      },
+      "member": 250,
+      "type": "recommendedAccessory",
+      "perDay": true,
+      "customPricingScheme": "custom_pricing_11",
+      "hasInventory": true,
+      "displayRetailPrice": 0,
+      "subscriptionProduct": false,
+      "subscriptionMonthlyPrice": 0,
+      "locations": [
+        4,
+        17593
+      ],
+      "singleUnit": false,
+      "defaultSelection": "PRE_SELECTED",
+      "packageGroupName": "Beverage Package (required)",
+      "isGroupMandatoryOneSelection": false,
+      "usage": null
+    },
+    {
+      "id": 1031,
+      "name": {
+        "en": "Meeting Package Plus: DKK 119 per person",
+        "dk": "Mødepakke Plus: 119 kr. pr. person"
+      },
+      "descriptionWeb": {
+        "en": "<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">Includes:</span></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Freshly baked croissants from Hart Bageri</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Freshly baked bread rolls with cold cuts and cheese</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Seasonal fruit</span></li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">Our most popular option &ndash; providing energy and keeping you satisfied throughout the morning.</span></p>",
+        "dk": "<p>Indeholder:</p>\n<ul>\n<li style=\"font-family: inherit; color: inherit;\">Friskbagte croissanter Hart Bageri</li>\n<li>Friskbagte boller med p&aring;l&aelig;g og ost</li>\n<li class=\"li1\">S&aelig;sonens frugt<br /><br /></li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">Vores mest popul&aelig;re l&oslash;sning &ndash; giver energi og m&aelig;thed til hele formiddagen.&nbsp;</p>"
+      },
+      "usageAreas": {
+        "en": "",
+        "dk": ""
+      },
+      "sizeUnits": 1,
+      "images": [
+        {
+          "link": "/uploads1/tools/Morgenfavorit_1788176659.jpg",
+          "heading": {
+            "dk": "Morgenfavorit",
+            "en": ""
+          }
+        }
+      ],
+      "price": 119,
+      "priceExclVat": 95.2,
+      "vatRate": 0.25,
+      "customListPrice": {
+        "dk": "119 kr. pr. person",
+        "en": "118,75 kr. pr. person"
+      },
+      "member": 119,
+      "type": "recommendedAccessory",
+      "perDay": true,
+      "customPricingScheme": "custom_pricing_12",
+      "hasInventory": false,
+      "displayRetailPrice": 0,
+      "subscriptionProduct": false,
+      "subscriptionMonthlyPrice": 0,
+      "locations": [
+        4,
+        17593
+      ],
+      "singleUnit": true,
+      "defaultSelection": "OPTIONAL",
+      "packageGroupName": "Catering Packages",
+      "isGroupMandatoryOneSelection": false,
+      "usage": null
+    },
+    {
+      "id": 1030,
+      "name": {
+        "en": "Meeting Package Basic: DKK 88 per person",
+        "dk": "Mødepakke Basis: 88 kr. pr. person"
+      },
+      "descriptionWeb": {
+        "en": "<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">Includes:</span></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Freshly baked croissants from Hart Bageri</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Seasonal fruit</span></li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">Ideal for short morning meetings or as a light start to the day.</span></p>\n<p><br style=\"font-weight: 400; font-family: inherit; color: inherit;\" /><br style=\"font-weight: 400; font-family: inherit; color: inherit;\" /><br /></p>",
+        "dk": "<p>Indeholder:</p>\n<ul>\n<li style=\"font-family: inherit; color: inherit;\">Friskbagte croissanter Hart Bageri</li>\n<li class=\"li1\">S&aelig;sonens frugt<br /><br /></li>\n</ul>\n<p>Ideel til korte morgenm&oslash;der eller som en let start p&aring; dagen.</p>"
+      },
+      "usageAreas": {
+        "en": "",
+        "dk": ""
+      },
+      "sizeUnits": 1,
+      "images": [
+        {
+          "link": "/uploads1/tools/Croissant_1785926299.jpg",
+          "heading": {
+            "dk": "Croissant",
+            "en": ""
+          }
+        }
+      ],
+      "price": 88,
+      "priceExclVat": 70.4,
+      "vatRate": 0.25,
+      "customListPrice": {
+        "dk": "88 kr. pr. person",
+        "en": "94 kr. pr. person"
+      },
+      "member": 88,
+      "type": "recommendedAccessory",
+      "perDay": true,
+      "customPricingScheme": "custom_pricing_12",
+      "hasInventory": false,
+      "displayRetailPrice": 0,
+      "subscriptionProduct": false,
+      "subscriptionMonthlyPrice": 0,
+      "locations": [
+        4,
+        17593
+      ],
+      "singleUnit": false,
+      "defaultSelection": "OPTIONAL",
+      "packageGroupName": "Catering Packages",
+      "isGroupMandatoryOneSelection": false,
+      "usage": null
+    },
+    {
+      "id": 1032,
+      "name": {
+        "en": "Snack Package: DKK 44 per person",
+        "dk": "Snackpakke: 44 kr. pr. person"
+      },
+      "descriptionWeb": {
+        "en": "<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">Includes:</span></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Nuts</span></li>\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Dried figs and other snacks</span></li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">A healthier alternative to sweet treats &ndash; perfect for afternoon meetings.</span></p>\n<p><br style=\"font-weight: 400; font-family: inherit; color: inherit;\" /><br /></p>",
+        "dk": "<p>Indeholder:</p>\n<ul>\n<li class=\"li1\">N&oslash;dder</li>\n<li class=\"li1\">T&oslash;rrede figner og anden snack<br /><br /></li>\n</ul>\n<p>Et sundere alternativ til det s&oslash;de &ndash; perfekt til eftermiddagsm&oslash;der.</p>\n<p style=\"font-family: inherit; color: inherit;\">&nbsp;</p>"
+      },
+      "usageAreas": {
+        "en": "",
+        "dk": ""
+      },
+      "sizeUnits": 1,
+      "images": [
+        {
+          "link": "/uploads1/tools/Nødder_og_dadler_1790857217.jpg",
+          "heading": {
+            "dk": "Nødder",
+            "en": "Nødder"
+          }
+        }
+      ],
+      "price": 44,
+      "priceExclVat": 35.2,
+      "vatRate": 0.25,
+      "customListPrice": {
+        "dk": "44 kr. pr. person",
+        "en": "48,75 kr. pr. person"
+      },
+      "member": 44,
+      "type": "recommendedAccessory",
+      "perDay": true,
+      "customPricingScheme": "custom_pricing_12",
+      "hasInventory": false,
+      "displayRetailPrice": 0,
+      "subscriptionProduct": false,
+      "subscriptionMonthlyPrice": 0,
+      "locations": [
+        4,
+        17593
+      ],
+      "singleUnit": false,
+      "defaultSelection": "OPTIONAL",
+      "packageGroupName": "Treats for the Day",
+      "isGroupMandatoryOneSelection": false,
+      "usage": null
+    },
+    {
+      "id": 1034,
+      "name": {
+        "dk": "Den søde pause: 38 kr. pr. person",
+        "en": "A Sweet Break: DKK 38 per person"
+      },
+      "descriptionWeb": {
+        "en": "<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">Includes:</span></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Sweets and chocolate</span></li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">A sweet break &ndash; always a crowd-pleaser.</span></p>\n<p><br style=\"font-weight: 400; font-family: inherit; color: inherit;\" /><br style=\"font-weight: 400; font-family: inherit; color: inherit;\" /><br /></p>",
+        "dk": "<p>Indeholder:</p>\n<ul>\n<li class=\"li1\">\n<p style=\"font-family: inherit; color: inherit;\">Slik og chokolade&nbsp;</p>\n</li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\">Den s&oslash;de pause &ndash; altid et hit.</p>\n<p>&nbsp;</p>"
+      },
+      "usageAreas": {
+        "en": "",
+        "dk": ""
+      },
+      "sizeUnits": 1,
+      "images": [
+        {
+          "link": "/uploads1/tools/Slik_&_chokolade_1790856655.jpg",
+          "heading": {
+            "dk": "Slik & chokolade",
+            "en": "Chokolade"
+          }
+        }
+      ],
+      "price": 45,
+      "priceExclVat": 36,
+      "vatRate": 0.25,
+      "customListPrice": {
+        "dk": "38 kr. pr. person",
+        "en": "43,75 kr. pr. person"
+      },
+      "member": 45,
+      "type": "recommendedAccessory",
+      "perDay": true,
+      "customPricingScheme": "custom_pricing_12",
+      "hasInventory": false,
+      "displayRetailPrice": 0,
+      "subscriptionProduct": false,
+      "subscriptionMonthlyPrice": 0,
+      "locations": [
+        4,
+        17593
+      ],
+      "singleUnit": false,
+      "defaultSelection": "OPTIONAL",
+      "packageGroupName": "Treats for the Day",
+      "isGroupMandatoryOneSelection": false,
+      "usage": null
+    },
+    {
+      "id": 1035,
+      "name": {
+        "dk": "Frisk frugt: 56 kr. pr. person ",
+        "en": "Fresh Fruit: DKK 56 per person"
+      },
+      "descriptionWeb": {
+        "dk": "<p>Indeholder:</p>\n<ul>\n<li class=\"li1\">\n<p style=\"font-family: inherit; color: inherit;\">Frugt, flot anrettet</p>\n</li>\n</ul>\n<p>Et friskt og let tilvalg til jeres m&oslash;de.</p>",
+        "en": "<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">Includes:</span></p>\n<ul style=\"font-family: inherit; color: inherit;\">\n<li style=\"font-weight: 400;\" aria-level=\"1\"><span style=\"font-weight: 400;\">Fresh fruit, beautifully plated</span></li>\n</ul>\n<p style=\"font-family: inherit; color: inherit;\"><span style=\"font-weight: 400;\">A fresh and light addition to your meeting.</span></p>\n<p><br style=\"font-weight: 400; font-family: inherit; color: inherit;\" /><br style=\"font-weight: 400; font-family: inherit; color: inherit;\" /><br /></p>"
+      },
+      "usageAreas": {
+        "dk": "",
+        "en": ""
+      },
+      "sizeUnits": 1,
+      "images": [
+        {
+          "link": "/uploads1/tools/Frugtfad_1788175602.jpg",
+          "heading": {
+            "dk": "Frugt",
+            "en": ""
+          }
+        }
+      ],
+      "price": 56,
+      "priceExclVat": 44.8,
+      "vatRate": 0.25,
+      "customListPrice": {
+        "dk": "56 kr. pr. person",
+        "en": "56,25 kr. pr. person"
+      },
+      "member": 56,
+      "type": "recommendedAccessory",
+      "perDay": true,
+      "customPricingScheme": "custom_pricing_12",
+      "hasInventory": false,
+      "displayRetailPrice": 0,
+      "subscriptionProduct": false,
+      "subscriptionMonthlyPrice": 0,
+      "locations": [
+        4,
+        17593
+      ],
+      "singleUnit": false,
+      "defaultSelection": "OPTIONAL",
+      "packageGroupName": "Treats for the Day",
+      "isGroupMandatoryOneSelection": false,
+      "usage": null
+    }
+  ],
+  "variants": [
+    {
+      "variantId": 6,
+      "optionCombination": [
+        [
+          5,
+          6
+        ]
+      ],
+      "productGroupId": 1022,
+      "variantProductId": 1038,
+      "showInfo": false,
+      "hasInventory": true,
+      "name": {
+        "dk": "Business Lounge (Setup Group table setup (up to 20 people))",
+        "en": "Business Lounge (Setup Group table setup (up to 20 people))"
+      },
+      "description": null,
+      "images": [
+        {
+          "link": "../uploads/no-photo.png",
+          "heading": "-"
+        }
+      ],
+      "subscriptionProduct": false,
+      "priceSubscription": null,
+      "customPricingScheme": "custom_pricing_10"
+    },
+    {
+      "variantId": 5,
+      "optionCombination": [
+        [
+          5,
+          5
+        ]
+      ],
+      "productGroupId": 1022,
+      "variantProductId": 1037,
+      "showInfo": false,
+      "hasInventory": true,
+      "name": {
+        "dk": "Business Lounge (Setup Conference-style seating (up to 15 people))",
+        "en": "Business Lounge (Setup Conference-style seating (up to 15 people))"
+      },
+      "description": null,
+      "images": [
+        {
+          "link": "../uploads/no-photo.png",
+          "heading": "-"
+        }
+      ],
+      "subscriptionProduct": false,
+      "priceSubscription": null,
+      "customPricingScheme": "custom_pricing_10"
+    }
+  ],
+  "variantDimensions": [
+    {
+      "dimensionId": 5,
+      "dimensionName": {
+        "dk": "Setup",
+        "en": "Setup"
+      },
+      "optionId": 5,
+      "optionName": "Conference-style seating (up to 15 people)",
+      "optionShortName": "Conference-style seating (up to 15 people)",
+      "subproductId": null,
+      "subproductProductGroupId": null,
+      "subproductDimensionId": null,
+      "subproductGroupId": null,
+      "required": true,
+      "showImage": false,
+      "showInfo": false,
+      "displayOrderDimension": 0,
+      "displayOrderOption": 0,
+      "images": [
+        {}
+      ]
+    },
+    {
+      "dimensionId": 5,
+      "dimensionName": {
+        "dk": "Setup",
+        "en": "Setup"
+      },
+      "optionId": 6,
+      "optionName": "Group table setup (up to 20 people)",
+      "optionShortName": "Group table setup (up to 20 people)",
+      "subproductId": null,
+      "subproductProductGroupId": null,
+      "subproductDimensionId": null,
+      "subproductGroupId": null,
+      "required": true,
+      "showImage": false,
+      "showInfo": false,
+      "displayOrderDimension": 0,
+      "displayOrderOption": 1,
+      "images": [
+        {}
+      ]
+    }
+  ],
+  "userPreferedLocation": null,
+  "photosVideos": [],
+  "locations": [
+    {
+      "id": 4,
+      "name": "Floating G.O.A.T.",
+      "address": "Langebrogade 1C",
+      "lat": 55.670800884163,
+      "lon": 12.580856683732,
+      "locationGroupName": "-",
+      "openingHours": "-",
+      "channelId": 1,
+      "channelGroupId": 1,
+      "handoverUserTimeForPickup": [
+        {
+          "id": 201,
+          "displayName": "08:00",
+          "hourInDayStart": "08:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 232,
+          "displayName": "08:00",
+          "hourInDayStart": "08:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 202,
+          "displayName": "08:30",
+          "hourInDayStart": "08:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 233,
+          "displayName": "08:30",
+          "hourInDayStart": "08:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 234,
+          "displayName": "09:00",
+          "hourInDayStart": "09:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 203,
+          "displayName": "09:00",
+          "hourInDayStart": "09:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 204,
+          "displayName": "09:30",
+          "hourInDayStart": "09:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 235,
+          "displayName": "09:30",
+          "hourInDayStart": "09:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 236,
+          "displayName": "10:00",
+          "hourInDayStart": "10:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 205,
+          "displayName": "10:00",
+          "hourInDayStart": "10:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 206,
+          "displayName": "10:30",
+          "hourInDayStart": "10:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 237,
+          "displayName": "10:30",
+          "hourInDayStart": "10:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 207,
+          "displayName": "11:00",
+          "hourInDayStart": "11:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 238,
+          "displayName": "11:00",
+          "hourInDayStart": "11:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 208,
+          "displayName": "11:30",
+          "hourInDayStart": "11:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 239,
+          "displayName": "11:30",
+          "hourInDayStart": "11:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 240,
+          "displayName": "12:00",
+          "hourInDayStart": "12:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 209,
+          "displayName": "12:00",
+          "hourInDayStart": "12:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 210,
+          "displayName": "12:30",
+          "hourInDayStart": "12:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 241,
+          "displayName": "12:30",
+          "hourInDayStart": "12:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 211,
+          "displayName": "13:00",
+          "hourInDayStart": "13:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 242,
+          "displayName": "13:00",
+          "hourInDayStart": "13:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 243,
+          "displayName": "13:30",
+          "hourInDayStart": "13:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 212,
+          "displayName": "13:30",
+          "hourInDayStart": "13:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 244,
+          "displayName": "14:00",
+          "hourInDayStart": "14:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 213,
+          "displayName": "14:00",
+          "hourInDayStart": "14:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 245,
+          "displayName": "14:30",
+          "hourInDayStart": "14:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 214,
+          "displayName": "14:30",
+          "hourInDayStart": "14:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 246,
+          "displayName": "15:00",
+          "hourInDayStart": "15:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 215,
+          "displayName": "15:00",
+          "hourInDayStart": "15:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 247,
+          "displayName": "15:30",
+          "hourInDayStart": "15:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 216,
+          "displayName": "15:30",
+          "hourInDayStart": "15:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 217,
+          "displayName": "16:00",
+          "hourInDayStart": "16:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 248,
+          "displayName": "16:00",
+          "hourInDayStart": "16:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 249,
+          "displayName": "16:30",
+          "hourInDayStart": "16:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 218,
+          "displayName": "16:30",
+          "hourInDayStart": "16:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 250,
+          "displayName": "17:00",
+          "hourInDayStart": "17:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 219,
+          "displayName": "17:00",
+          "hourInDayStart": "17:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 251,
+          "displayName": "17:30",
+          "hourInDayStart": "17:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 220,
+          "displayName": "17:30",
+          "hourInDayStart": "17:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 221,
+          "displayName": "18:00",
+          "hourInDayStart": "18:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 252,
+          "displayName": "18:00",
+          "hourInDayStart": "18:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 222,
+          "displayName": "18:30",
+          "hourInDayStart": "18:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 253,
+          "displayName": "18:30",
+          "hourInDayStart": "18:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 254,
+          "displayName": "19:00",
+          "hourInDayStart": "19:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 223,
+          "displayName": "19:00",
+          "hourInDayStart": "19:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 224,
+          "displayName": "19:30",
+          "hourInDayStart": "19:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 255,
+          "displayName": "19:30",
+          "hourInDayStart": "19:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 256,
+          "displayName": "20:00",
+          "hourInDayStart": "20:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 225,
+          "displayName": "20:00",
+          "hourInDayStart": "20:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 226,
+          "displayName": "20:30",
+          "hourInDayStart": "20:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 227,
+          "displayName": "21:00",
+          "hourInDayStart": "21:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 228,
+          "displayName": "21:30",
+          "hourInDayStart": "21:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 229,
+          "displayName": "22:00",
+          "hourInDayStart": "22:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 230,
+          "displayName": "22:30",
+          "hourInDayStart": "22:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 231,
+          "displayName": "23:00",
+          "hourInDayStart": "23:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        }
+      ],
+      "handoverUserTimeForReturn": [
+        {
+          "id": 257,
+          "displayName": "09:00",
+          "hourInDayStart": "09:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 286,
+          "displayName": "09:00",
+          "hourInDayStart": "09:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 287,
+          "displayName": "09:30",
+          "hourInDayStart": "09:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 258,
+          "displayName": "09:30",
+          "hourInDayStart": "09:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 288,
+          "displayName": "10:00",
+          "hourInDayStart": "10:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 259,
+          "displayName": "10:00",
+          "hourInDayStart": "10:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 289,
+          "displayName": "10:30",
+          "hourInDayStart": "10:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 260,
+          "displayName": "10:30",
+          "hourInDayStart": "10:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 261,
+          "displayName": "11:00",
+          "hourInDayStart": "11:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 290,
+          "displayName": "11:00",
+          "hourInDayStart": "11:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 262,
+          "displayName": "11:30",
+          "hourInDayStart": "11:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 291,
+          "displayName": "11:30",
+          "hourInDayStart": "11:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 292,
+          "displayName": "12:00",
+          "hourInDayStart": "12:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 263,
+          "displayName": "12:00",
+          "hourInDayStart": "12:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 264,
+          "displayName": "12:30",
+          "hourInDayStart": "12:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 293,
+          "displayName": "12:30",
+          "hourInDayStart": "12:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 265,
+          "displayName": "13:00",
+          "hourInDayStart": "13:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 294,
+          "displayName": "13:00",
+          "hourInDayStart": "13:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 266,
+          "displayName": "13:30",
+          "hourInDayStart": "13:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 295,
+          "displayName": "13:30",
+          "hourInDayStart": "13:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 296,
+          "displayName": "14:00",
+          "hourInDayStart": "14:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 267,
+          "displayName": "14:00",
+          "hourInDayStart": "14:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 268,
+          "displayName": "14:30",
+          "hourInDayStart": "14:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 297,
+          "displayName": "14:30",
+          "hourInDayStart": "14:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 298,
+          "displayName": "15:00",
+          "hourInDayStart": "15:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 269,
+          "displayName": "15:00",
+          "hourInDayStart": "15:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 270,
+          "displayName": "15:30",
+          "hourInDayStart": "15:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 299,
+          "displayName": "15:30",
+          "hourInDayStart": "15:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 300,
+          "displayName": "16:00",
+          "hourInDayStart": "16:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 271,
+          "displayName": "16:00",
+          "hourInDayStart": "16:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 301,
+          "displayName": "16:30",
+          "hourInDayStart": "16:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 272,
+          "displayName": "16:30",
+          "hourInDayStart": "16:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 273,
+          "displayName": "17:00",
+          "hourInDayStart": "17:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 302,
+          "displayName": "17:00",
+          "hourInDayStart": "17:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 274,
+          "displayName": "17:30",
+          "hourInDayStart": "17:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 303,
+          "displayName": "17:30",
+          "hourInDayStart": "17:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 275,
+          "displayName": "18:00",
+          "hourInDayStart": "18:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 304,
+          "displayName": "18:00",
+          "hourInDayStart": "18:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 305,
+          "displayName": "18:30",
+          "hourInDayStart": "18:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 276,
+          "displayName": "18:30",
+          "hourInDayStart": "18:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 277,
+          "displayName": "19:00",
+          "hourInDayStart": "19:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 306,
+          "displayName": "19:00",
+          "hourInDayStart": "19:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 307,
+          "displayName": "19:30",
+          "hourInDayStart": "19:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 278,
+          "displayName": "19:30",
+          "hourInDayStart": "19:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 308,
+          "displayName": "20:00",
+          "hourInDayStart": "20:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "0000100",
+          "cutOffTime": null
+        },
+        {
+          "id": 279,
+          "displayName": "20:00",
+          "hourInDayStart": "20:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 280,
+          "displayName": "20:30",
+          "hourInDayStart": "20:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 281,
+          "displayName": "21:00",
+          "hourInDayStart": "21:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 282,
+          "displayName": "21:30",
+          "hourInDayStart": "21:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 283,
+          "displayName": "22:00",
+          "hourInDayStart": "22:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 284,
+          "displayName": "22:30",
+          "hourInDayStart": "22:30:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        },
+        {
+          "id": 285,
+          "displayName": "23:00",
+          "hourInDayStart": "23:00:00",
+          "autoHandoverUserTimeId": null,
+          "autoHandoverUserFlipDay": null,
+          "dayOfWeek": "1111000",
+          "cutOffTime": null
+        }
+      ],
+      "description": null
+    }
+  ],
+  "retailPriceForDisplay": 0,
+  "displayRetailPrice": false,
+  "slug": "business-lounge",
+  "customPricingScheme": "custom_pricing_10",
+  "subscriptionProduct": false,
+  "subscriptionMonthlyPrice": 0,
+  "subscriptionMonthlyPriceExclVat": null,
+  "productQuestionTemplateId": 1,
+  "productQuestionEnable": true,
+  "productQuestionTemplates": {
+    "name": "Disclaimer",
+    "display_on_add_to_cart": false,
+    "questions": [
+      {
+        "id": 1,
+        "product_question_template_id": 1,
+        "question": {
+          "en": "I confirm that I am at least 25 years old and understand that parties and smoking are not permitted on board",
+          "dk": "Jeg bekræfter, at jeg er mindst 25 år, og er indforstået med, at fester og rygning ikke er tilladt om bord"
+        },
+        "answer_type": "dropdown",
+        "predefined_values": {
+          "en": [
+            "Yes",
+            "No"
+          ],
+          "dk": [
+            "Ja",
+            "Nej"
+          ]
+        },
+        "is_required": true,
+        "display_order": 1
+      }
+    ]
+  }
+}
