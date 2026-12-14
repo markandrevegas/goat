@@ -12,22 +12,26 @@ const {
 	status,
 	error
 } = await getPages({
-	include: ["terms-and-conditions", "privacy-policy", "about-us"],
+	include: ["terms-and-conditions", "privacy-policy", "about-us", "posts"],
 	exclude: []
 })
+
+const titleOverrides: Record<string, string> = {
+	"information-for-guests": "Information for guests"
+}
 
 const pageItems = computed(() => {
 	const list = unref(footerPages)
 	if (!list || !Array.isArray(list)) return []
 
 	return list.map((item) => {
-		if (item.slug === "information-for-guests") {
-			return {
-				...item,
-				title: { ...item.title, rendered: "Information for guests" }
-			}
+		const override = titleOverrides[item.slug]
+		if (!override) return item
+
+		return {
+			...item,
+			title: { ...item.title, rendered: override }
 		}
-		return item
 	})
 })
 
@@ -59,7 +63,6 @@ const isDev = import.meta.dev
 						<li v-for="item in pageItems" :key="item.id" class="w-max">
 							<NuxtLink :to="`/${item.slug}`" class="w-max font-semibold transition-opacity duration-400 hover:border-b-2" v-html="item.title.rendered"></NuxtLink>
 						</li>
-						<li v-if="isDev" class="w-max"><a href="/posts" class="text-palladian w-max font-semibold transition-opacity duration-400 hover:border-b-2">Blog</a></li>
 						<li class="w-max">
 							<TextButton @click="openBanner" iconPos="right" :event-name="'open_cookie_settings'" :text="'Open cookie settings'" aria-haspopup="dialog" aria-expanded="false" aria-controls="cookie-settings-modal" class="text-palladian w-max pb-0 font-semibold transition-opacity duration-400 hover:border-b-2">
 								<template #icon>

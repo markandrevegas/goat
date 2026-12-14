@@ -42,6 +42,7 @@ const props = defineProps<{
 }>()
 
 const sharedLayout = useLayoutStyle()
+console.log(sharedLayout.value)
 watch(
 	() => props.layoutStyle ?? props.acf?.layoutstyle,
 	(value) => {

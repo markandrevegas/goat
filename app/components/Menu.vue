@@ -33,29 +33,24 @@ const {
 })
 
 const centerOrder = ["meetings-and-events", "rooftop-terrace", "apartments"]
-
+const titleOverrides: Record<string, string> = {
+	"information-for-guests": "Information for guests",
+	"meetings-and-events": "Meetings and Events",
+	"about-us": "About us",
+	"extra-services": "Extra services"
+}
 const pageItems = computed(() => {
-	if (!menuPages.value) return []
-	return menuPages.value.map((item) => {
-		if (item.slug === "information-for-guests") {
-			return {
-				...item,
-				title: { ...item.title, rendered: "Information for guests" }
-			}
+	const list = unref(menuPages)
+	if (!list || !Array.isArray(list)) return []
+
+	return list.map((item) => {
+		const override = titleOverrides[item.slug]
+		if (!override) return item
+
+		return {
+			...item,
+			title: { ...item.title, rendered: override }
 		}
-		if (item.slug === "meetings-and-events") {
-			return {
-				...item,
-				title: { ...item.title, rendered: "Meeting and Events" }
-			}
-		}
-		if (item.slug === "about-us") {
-			return {
-				...item,
-				title: { ...item.title, rendered: "About us" }
-			}
-		}
-		return item
 	})
 })
 
