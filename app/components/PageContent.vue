@@ -196,7 +196,7 @@ const bookedRanges = computed(() => data.value?.bookedRanges ?? [])
 					<div class="text-palladian pb-5 text-sm leading-relaxed [&_a]:underline [&_li]:pl-1 [&_ol]:list-decimal [&_ol]:space-y-1 [&_ol]:pl-5 [&_ul]:list-disc [&_ul]:space-y-1 [&_ul]:pl-5 [&_ul_ul]:mt-1 [&>*+*]:mt-3" v-html="acf?.extended_info_content"></div>
 				</details>
 				<div v-if="['simple-meeting', 'extra-services'].includes(slug)" class="mt-8">
-					<h3 class="text-xl mb-6">Available extras</h3>
+					<h3 class="mb-6 text-xl">Available extras</h3>
 					<ul v-if="extras.length" class="flex flex-col gap-4">
 						<li v-for="extra in extras" :key="extra.id">
 							<details class="group border-palladian mb-4 w-full border-t [interpolate-size:allow-keywords] details-content:h-0 details-content:overflow-hidden details-content:opacity-0 details-content:transition-[height,opacity,content-visibility] details-content:transition-discrete details-content:duration-300 details-content:ease-out open:details-content:h-auto open:details-content:opacity-100">

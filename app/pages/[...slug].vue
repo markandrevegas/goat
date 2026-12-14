@@ -19,7 +19,7 @@ interface YoastHead {
 }
 
 const route = useRoute()
-const { getContentBySlug, getPages } = useWordPress()
+const { getContentBySlug, getPages, getPostCards } = useWordPress()
 
 const slugParam = computed(() => {
 	const params = route.params.slug
@@ -71,6 +71,17 @@ if (!rawContentData.value) {
 const isPage = computed(() => rawContentData.value?._type === "pages")
 const isPost = computed(() => rawContentData.value?._type === "posts")
 
+const formatDate = (iso: string) =>
+	new Intl.DateTimeFormat("da-DK", {
+		year: "numeric",
+		month: "long",
+		day: "numeric",
+		timeZone: "UTC"
+	}).format(new Date(iso))
+
+const imageOf = (post: any) => post._embedded?.["wp:featuredmedia"]?.[0]
+const isBlogIndex = route.path === "/posts"
+
 const hasContent = computed(() => !!rawContentData.value)
 
 const contentId = computed(() => rawContentData.value?.id || null)
@@ -114,6 +125,7 @@ const formattedDate = computed(() => {
 })
 
 const { data: allPages } = await getPages()
+const { data: posts } = await getPostCards({ exclude: ["hello-world"] })
 
 const forApartments = ["rooftop-terrace"]
 const forEvents = ["business-lounge", "rooftop-terrace", "meetings-and-events"]
@@ -302,6 +314,25 @@ useSeoMeta({
 		</div>
 		<div v-if="contentSlug === 'booking'" class="mx-auto h-max max-w-6xl">
 			<BookingEmbed :src="bookingUrl" />
+		</div>
+		<div v-if="contentSlug === 'posts'" class="mx-auto max-w-4xl">
+			<ul v-if="posts?.length" class="columns-1 gap-6 sm:columns-2 md:columns-3 lg:columns-4">
+				<li v-for="post in posts" :key="post.id" class="mb-8 break-inside-avoid-column">
+					<NuxtLink :to="`/${post.slug}`" class="group flex flex-col">
+						<div class="mb-4 w-full overflow-hidden bg-black/5">
+							<NuxtImg :src="imageOf(post).source_url" :alt="imageOf(post).alt_text || ''" :width="imageOf(post).media_details?.width || 800" :height="imageOf(post).media_details?.height || 600" sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw" loading="lazy" format="webp" class="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-105" />
+						</div>
+
+						<h2 class="text-base leading-snug font-semibold group-hover:underline" v-html="post.title.rendered"></h2>
+
+						<div v-if="post.excerpt?.rendered" class="line-clamp-3 text-xs leading-relaxed" v-html="post.excerpt.rendered"></div>
+					</NuxtLink>
+				</li>
+			</ul>
+			<div v-else class="flex min-h-64 w-full flex-col items-center justify-center rounded-xl border border-dashed border-black/20 px-6 py-16 text-center lg:min-h-96">
+				<p class="text-lg font-semibold tracking-tight">No posts yet</p>
+				<p class="mt-1 max-w-sm text-sm leading-relaxed text-black/60">Check back soon. We're working on new content.</p>
+			</div>
 		</div>
 
 		<div v-if="['events', 'meetings-and-events', 'simple-meeting', 'rooftop-terrace', 'studio-apartment', 'bow-apartment', 'business-lounge'].includes(contentSlug)">
