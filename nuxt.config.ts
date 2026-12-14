@@ -89,19 +89,19 @@ export default defineNuxtConfig({
 	devtools: { enabled: process.env.NODE_ENV !== "production" },
 	modules: ["@tailwindcss/typography", "@nuxt/scripts", "nuxt-svgo", "@nuxt/fonts", "@nuxt/image", "@nuxtjs/sitemap"],
 	runtimeConfig: {
-		sharefoxEmail: process.env.SHAREFOX_EMAIL || "",
-		sharefoxPassword: process.env.SHAREFOX_PASSWORD || "",
-		sharefoxAuthUrl: process.env.SHAREFOX_AUTH_URL,
-		sharefoxAdminDomain: process.env.SHAREFOX_ADMIN_DOMAIN,
-		sharefoxApiUrl: process.env.SHAREFOX_API_URL,
-		sharefoxStoreUrl: process.env.SHAREFOX_SHOP_DOMAIN,
-		sharefoxShopDomain: process.env.SHAREFOX_SHOP_DOMAIN,
+		sharefoxEmail: "",
+		sharefoxPassword: "",
+		sharefoxAuthUrl: '',
+		sharefoxAdminDomain: '',
+		sharefoxApiUrl: '',
+		sharefoxStoreUrl: '',
+		sharefoxShopDomain: '',
 		public: {
 			siteUrl: "https://floatinggoat.dk",
-			goatWordpressUrl: process.env.NUXT_PUBLIC_GOAT_WORDPRESS_URL,
-			gtmId: process.env.NUXT_PUBLIC_GTM_ID || process.env.GTM_ID || "GTM-PN69ZCQJ",
-			sharefoxApiUrl: process.env.NUXT_PUBLIC_SHAREFOX_API_URL,
-			sharefoxShopDomain: process.env.NUXT_PUBLIC_SHAREFOX_SHOP_DOMAIN
+			goatWordpressUrl: '',
+			gtmId: "GTM-PN69ZCQJ",
+			sharefoxApiUrl: '',
+			sharefoxShopDomain: ''
 		}
 	},
 	site: {
