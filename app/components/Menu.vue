@@ -28,7 +28,7 @@ const {
 	status,
 	error
 } = await getPages({
-	include: ["apartments", "meetings-and-events", "rooftop-terrace", "information-for-guests", "about-us"],
+	include: ["apartments", "meetings-and-events", "rooftop-terrace", "extra-services", "information-for-guests", "about-us"],
 	exclude: []
 })
 
