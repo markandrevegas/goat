@@ -13,6 +13,8 @@ const props = defineProps<{
 	authorName: string
 	formattedDate: string
 	datePublished: string | null
+	dateUpdated: string | null
+	formattedDateUpdated: string
 	featuredImageUrl: string | null
 	featuredImageAlt: string
 	featuredImageWidth: number
@@ -36,7 +38,7 @@ const { data: postItems } = await getPosts({
 
 <template>
 	<article class="relative w-full">
-		<EntryHeader :layout-style="layoutStyle" :title="title" :author-name="authorName" :formatted-date="formattedDate" :date-published="datePublished" :featured-image-url="featuredImageUrl" :featured-image-alt="featuredImageAlt" :featured-image-width="featuredImageWidth" :featured-image-height="featuredImageHeight" />
+		<EntryHeader :layout-style="layoutStyle" :title="title" :author-name="authorName" :formatted-date="formattedDate" :date-published="datePublished" :date-updated="dateUpdated" :formatted-date-updated="formattedDateUpdated" :featured-image-url="featuredImageUrl" :featured-image-alt="featuredImageAlt" :featured-image-width="featuredImageWidth" :featured-image-height="featuredImageHeight" />
 
 		<div v-if="body && slug !== 'information-for-guests'" class="flex flex-col gap-4 md:grid md:grid-cols-4">
 			<div class="col-span-1 mb-8 sm:mb-0">

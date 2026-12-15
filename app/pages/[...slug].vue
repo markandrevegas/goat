@@ -16,6 +16,7 @@ interface YoastHead {
 	schema?: {
 		"@graph"?: YoastSchemaGraphItem[]
 	}
+	article_modified_time?: string
 }
 
 const route = useRoute()
@@ -122,6 +123,16 @@ const formattedDate = computed(() => {
 		day: "numeric",
 		timeZone: "UTC"
 	}).format(parsedDate)
+})
+const dateUpdated = computed(() => {
+	const gmt = rawContentData.value?.modified_gmt
+	if (gmt) return gmt.endsWith("Z") ? gmt : `${gmt}Z`
+	return yoastHead.value?.article_modified_time ?? null
+})
+
+const formattedDateUpdated = computed(() => {
+	if (!dateUpdated.value) return ""
+	return Number.isNaN(new Date(dateUpdated.value).getTime()) ? "" : formatDate(dateUpdated.value)
 })
 
 const { data: allPages } = await getPages()
@@ -284,6 +295,7 @@ useSeoMeta({
 	ogImageAlt: () => featuredImageAlt.value,
 	ogType: () => (isPost.value ? "article" : "website"),
 	articlePublishedTime: () => (isPost.value && rawContentData.value?.date ? `${rawContentData.value.date}Z` : undefined),
+	articleModifiedTime: () => (isPost.value ? (dateUpdated.value ?? undefined) : undefined),
 	twitterCard: "summary_large_image",
 	twitterTitle: () => cleanSeoTitle.value,
 	twitterDescription: () => cleanSeoDescription.value,
@@ -304,7 +316,7 @@ useSeoMeta({
 				<p class="text-sm text-red-600">Could not resolve route or the target slug is missing/unpublished.</p>
 			</div>
 
-			<PostContent v-else-if="hasContent && isPost" :title="contentTitle" :body="contentBody" :slug="contentSlug" :acf="contentAcf" :author-name="authorName" :formatted-date="formattedDate" :date-published="datePublished" :featured-image-url="featuredImageUrl" :featured-image-alt="featuredImageAlt" :featured-image-width="featuredImageWidth" :featured-image-height="featuredImageHeight" :layout-style="currentLayoutStyle" />
+			<PostContent v-else-if="hasContent && isPost" :title="contentTitle" :body="contentBody" :slug="contentSlug" :acf="contentAcf" :author-name="authorName" :formatted-date="formattedDate" :date-published="datePublished" :date-updated="dateUpdated" :formatted-date-updated="formattedDateUpdated" :featured-image-url="featuredImageUrl" :featured-image-alt="featuredImageAlt" :featured-image-width="featuredImageWidth" :featured-image-height="featuredImageHeight" :layout-style="currentLayoutStyle" />
 
 			<PageContent v-else-if="hasContent && isPage" :acf="contentAcf" :title="contentTitle" :body="contentBody" :slug="contentSlug" :excerpt="headerExcerpt" :featured-image-url="featuredImageUrl" :featured-image-alt="featuredImageAlt" :featured-image-width="featuredImageWidth" :featured-image-height="featuredImageHeight" :related-pages="relatedPages" :layout-style="currentLayoutStyle" :page-video-header-url="pageVideoHeaderUrl" :page-video-header-poster="pageVideoHeaderPoster" :date-published="datePublished" :formatted-date="formattedDate" />
 		</div>

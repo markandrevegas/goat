@@ -41,6 +41,9 @@ export interface WordPressPrivatePage extends WordPressPostOrPage {
 
 export interface WordPressPostOrPage extends WordPressBase {
 	date: string
+	date_gmt?: string
+	modified?: string
+	modified_gmt?: string
 	content: {
 		rendered: string
 	}

@@ -3,6 +3,8 @@ import Instagram from "~/components/icons/Instagram.vue"
 import Facebook from "~/components/icons/Facebook.vue"
 import Linkedin from "~/components/icons/Linkedin.vue"
 import PrimaryButton from "~/components/ui/PrimaryButton.vue"
+import PostIcon from "~/components/icons/PostIcon.vue"
+import EditedIcon from "~/components/icons/EditedIcon.vue"
 import PageVideoHeader from "~/components/PageVideoHeader.vue"
 
 const facebookUrl = "https://facebook.com/FloatingGOATCopenhagen"
@@ -17,6 +19,8 @@ const props = defineProps<{
 	authorName?: string
 	formattedDate?: string
 	datePublished?: string | null
+	dateUpdated?: string | null
+	formattedDateUpdated?: string
 	featuredImageUrl?: string | null
 	featuredImageAlt?: string
 	featuredImageWidth?: number
@@ -34,6 +38,7 @@ const props = defineProps<{
 if (import.meta.dev) {
 	// console.log(props.callToActionUrl)
 }
+const showUpdated = computed(() => !!props.formattedDateUpdated && props.formattedDateUpdated !== props.formattedDate)
 </script>
 
 <template>
@@ -46,10 +51,18 @@ if (import.meta.dev) {
 				<div v-if="callToAction" class="flex w-full justify-start">
 					<PrimaryButton :url="callToActionUrl" rel="nofollow" :event-params="{ button_location: slug }" target="_self" :text="callToAction" :event-name="'start_booking_' + slug" class="bg-palladian text-brand hover:bg-brand/80 hover:text-palladian mt-4 mb-8 text-xl uppercase hover:cursor-pointer" />
 				</div>
-				<div v-if="authorName || formattedDate" class="mt-4 flex flex-col space-x-2 text-sm">
-					<span v-if="authorName" class="font-medium">Published by {{ authorName }}</span>
-					<span v-if="authorName && formattedDate"></span>
-					<time v-if="formattedDate" :datetime="datePublished ?? undefined">{{ formattedDate }}</time>
+				<div v-if="authorName || formattedDate" class="mt-4 flex justify-start gap-2 text-sm">
+					<div class="flex items-center justify-start gap-2">
+						<PostIcon class="size-4" />
+						<time v-if="formattedDate" :datetime="datePublished ?? undefined">{{ formattedDate }}</time>
+					</div>
+					<span>|</span>
+					<div class="flex items-center justify-start gap-2">
+						<template v-if="showUpdated">
+							<EditedIcon class="size-4" />
+							<time :datetime="dateUpdated ?? undefined">{{ formattedDateUpdated }}</time>
+						</template>
+					</div>
 				</div>
 
 				<div class="mt-4 flex hidden items-center justify-center gap-4">
