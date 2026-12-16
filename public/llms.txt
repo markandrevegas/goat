@@ -2,11 +2,32 @@
 
 > Floating Goat is a venue and accommodation in central Copenhagen, Denmark, located beside Langebro.
 
+## Accommodation
+
+- [Apartments](https://floatinggoat.dk/apartments): Apartments for overnight stays at Floating Goat.
+
 ## Services
 
-- [Simple Meetings](https://www.floatinggoat.dk/simple-meetings): A flexible space for meetings and small business gatherings.
-- [Private Events](https://www.floatinggoat.dk/events/private-selskaber): A venue for private parties, celebrations and gatherings.
+- [Simple Meetings](https://floatinggoat.dk/simple-meeting): A flexible space for meetings and small business gatherings.
+- [Private Events](https://floatinggoat.dk/events): A venue for private parties, celebrations and gatherings.
+
+## Guest Information
+
+- [Information for Guests](https://www.floatinggoat.dk/information-for-guests): Practical information for guests, including location and contact details.
 
 ## Terms and Conditions
 
-- [Terms and Conditions](https://www.floatinggoat.dk/betingelser): Terms and conditions for using Floating Goat's accommodation and event spaces.
+- [Terms and Conditions](https://floatinggoat.dk/terms-and-conditions): Terms and conditions for using Floating Goat's accommodation and event spaces.
+- [Rental Terms for Private Customers](https://floatinggoat.dk/terms-private): Rental terms for private bookings.
+- [Rental Terms for Business Customers](https://floatinggoat.dk/terms-business): Rental terms for business bookings.
+
+## Location and Capacity
+
+- Address: Langebrogade 1C, 1411 Copenhagen K, Denmark (beside Langebro)
+- Meetings: up to 35 people
+- Private events: up to 12 seated, 35 standing
+
+## Contact and Booking
+
+- Email: info@floatinggoat.dk
+- Phone: +45 30 10 42 62
