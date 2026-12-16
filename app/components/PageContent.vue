@@ -183,8 +183,8 @@ const bookedRanges = computed(() => data.value?.bookedRanges ?? [])
 				</div>
 				<p v-if="!body" class="font-display italic">This page has no content body text.</p>
 				<div v-if="slug === 'terms-and-conditions'" class="flex flex-col justify-start gap-2">
-					<NuxtLink to="/terms-private" v-html="'For private rentals'" class="border-brand hover:border-palladian w-max border-b-2 font-semibold transition-opacity duration-400" />
-					<NuxtLink to="/terms-business" v-html="'For companies'" class="border-brand hover:border-palladian w-max border-b-2 font-semibold transition-opacity duration-400" />
+					<NuxtLink to="/terms-private" class="border-brand hover:border-palladian w-max border-b-2 font-semibold transition-opacity duration-400">For private rentals'</NuxtLink>
+					<NuxtLink to="/terms-business" class="border-brand hover:border-palladian w-max border-b-2 font-semibold transition-opacity duration-400">For companies</NuxtLink>
 				</div>
 				<PrimaryButton :text="acf?.call_to_action" :event-name="'book_meetings_and_events'" class="bg-brand text-palladian hover:bg-brand/80 hidden text-xl uppercase hover:cursor-pointer" />
 				<details v-if="acf?.extended_info_content" class="group border-palladian mt-8 w-full border-t [interpolate-size:allow-keywords] details-content:h-0 details-content:overflow-hidden details-content:opacity-0 details-content:transition-[height,opacity,content-visibility] details-content:transition-discrete details-content:duration-300 details-content:ease-out open:details-content:h-auto open:details-content:opacity-100">
