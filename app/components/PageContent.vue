@@ -120,7 +120,7 @@ useHead(() => {
 			"@type": "Offer",
 			url: `https://floatinggoat.dk/${props.slug}`,
 			price: String(p.price),
-			priceCurrency: "DKK",
+			priceCurrency: "DKK", 
 			availability: "https://schema.org/InStock",
 			hasMerchantReturnPolicy: "",
 			shippingDetails: ""
