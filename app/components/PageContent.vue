@@ -183,7 +183,7 @@ const bookedRanges = computed(() => data.value?.bookedRanges ?? [])
 				</div>
 				<p v-if="!body" class="font-display italic">This page has no content body text.</p>
 				<div v-if="slug === 'terms-and-conditions'" class="flex flex-col justify-start gap-2">
-					<NuxtLink to="/terms-private" class="border-brand hover:border-palladian w-max border-b-2 font-semibold transition-opacity duration-400">For private rentals'</NuxtLink>
+					<NuxtLink to="/terms-private" class="border-brand hover:border-palladian w-max border-b-2 font-semibold transition-opacity duration-400">For private rentals</NuxtLink>
 					<NuxtLink to="/terms-business" class="border-brand hover:border-palladian w-max border-b-2 font-semibold transition-opacity duration-400">For companies</NuxtLink>
 				</div>
 				<PrimaryButton :text="acf?.call_to_action" :event-name="'book_meetings_and_events'" class="bg-brand text-palladian hover:bg-brand/80 hidden text-xl uppercase hover:cursor-pointer" />
